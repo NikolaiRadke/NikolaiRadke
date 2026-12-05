@@ -2,9 +2,12 @@
 
 Software Developer for Desktop and Embedded Systems · Open for remote freelance work.
 
-### 🔧 Current focus: Arduino & MCU tooling
-*A toolchain for "modern" Arduino development: AI assistance, agentic coding, real debugging and multitasking.*
+### Newest Project:
+* **[AI.duino](https://github.com/NikolaiRadke/Funkpetze)** – A radio snitch for the Oxocard Connect.
 
+<details>
+<summary><b>🔧 Arduino & MCU tooling</b></summary>
+  
 * **[AI.duino](https://github.com/NikolaiRadke/AI.duino)** – An Arduino AI assistant. Enhance your IDE with AI!
 * **[Agentuino](https://github.com/NikolaiRadke/Agentuino)** – Agentic coding specialist, little brother of AI.duino, connects to ArduDebug.
 * **[ArduDebug](https://github.com/NikolaiRadke/ArduDebug)** – Native IDE debugging for Arduino AVR boards (UNO/Nano/Leonardo/Mega/...)
