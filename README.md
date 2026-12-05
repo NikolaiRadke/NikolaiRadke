@@ -2,7 +2,7 @@
 
 Software Developer for Desktop and Embedded Systems · Open for remote freelance work.
 
-## Newest Project:
+## Newest Project
 * **[Funkpetze](https://github.com/NikolaiRadke/Funkpetze)** – A radio snitch for the Oxocard Connect.
 
 ## My Projects
