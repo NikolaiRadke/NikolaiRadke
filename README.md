@@ -2,9 +2,10 @@
 
 Software Developer for Desktop and Embedded Systems · Open for remote freelance work.
 
-### Newest Project:
-* **[AI.duino](https://github.com/NikolaiRadke/Funkpetze)** – A radio snitch for the Oxocard Connect.
+## Newest Project:
+* **[Funkpetze](https://github.com/NikolaiRadke/Funkpetze)** – A radio snitch for the Oxocard Connect.
 
+## My Projects
 <details open>
 <summary><b>🔧 Arduino & MCU tooling</b></summary>
   
@@ -18,7 +19,8 @@ Software Developer for Desktop and Embedded Systems · Open for remote freelance
   
 <details>
 <summary><b>🧰 More tools</b></summary>
-
+  
+* **[Funkpetze](https://github.com/NikolaiRadke/Funkpetze)** – A radio snitch for the Oxocard Connect.
 * **[LibreAssist](https://github.com/NikolaiRadke/LibreAssist)** – A LibreOffice extension with REAL agentic writing!
 * **[Stopify](https://github.com/NikolaiRadke/Stopify)** – Noise analysis tool. Pauses Spotify when it gets noisy.
 * **[JQ6500 rescue tool](https://github.com/NikolaiRadke/JQ6500-rescue-tool)** – Graphical upload interface for your JQ6500 MP3 module.
