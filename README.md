@@ -14,7 +14,8 @@ Software Developer for Desktop and Embedded Systems · Open for remote freelance
 * **[TinyRTOS](https://github.com/NikolaiRadke/TinyRTOS)** – Multitasking for 8-bit AVR MCUs (Arduino, ATtiny, etc.)
 * **[Arduino+](https://github.com/NikolaiRadke/ArduinoPlus)** – Essential tools for a better Arduino IDE experience.
 * **[Extension Manager](https://github.com/NikolaiRadke/Extension-Manager)** – Manage your Arduino IDE 2.x extensions.
-
+</details>
+  
 <details>
 <summary><b>🧰 More tools</b></summary>
 
