@@ -5,7 +5,7 @@ Software Developer for Desktop and Embedded Systems · Open for remote freelance
 ### Newest Project:
 * **[AI.duino](https://github.com/NikolaiRadke/Funkpetze)** – A radio snitch for the Oxocard Connect.
 
-<details>
+<details open>
 <summary><b>🔧 Arduino & MCU tooling</b></summary>
   
 * **[AI.duino](https://github.com/NikolaiRadke/AI.duino)** – An Arduino AI assistant. Enhance your IDE with AI!
