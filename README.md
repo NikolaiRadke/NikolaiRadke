@@ -19,7 +19,8 @@ Software Developer for Desktop and Embedded Systems · Open for remote freelance
   
 <details>
 <summary><b>🧰 More tools</b></summary>
-  
+
+* **[Schlaumeier](https://github.com/NikolaiRadke/Schlaumeier** - A cheeky little voice assistant for the Waveshare ESP32-S3-ePaper-1.54 V2. 
 * **[Funkpetze](https://github.com/NikolaiRadke/Funkpetze)** – A radio snitch for the Oxocard Connect.
 * **[LibreAssist](https://github.com/NikolaiRadke/LibreAssist)** – A LibreOffice extension with REAL agentic writing!
 * **[Stopify](https://github.com/NikolaiRadke/Stopify)** – Noise analysis tool. Pauses Spotify when it gets noisy.
