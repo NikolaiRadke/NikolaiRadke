@@ -3,6 +3,7 @@
 Software Developer for Desktop and Embedded Systems · Open for remote freelance work.
 
 ## ⚡ Newest Projects
+* **[Gindolink](https://github.com/NikolaiRadke/Gondolink)** - Full control for your Venice X internet radio.  
 * **[Schlaumeier](https://github.com/NikolaiRadke/Schlaumeier)** - A cheeky little voice assistant for the Waveshare ESP32-S3-ePaper-1.54 V2. 
 *  **[Funkpetze](https://github.com/NikolaiRadke/Funkpetze)** – A radio snitch for the Oxocard Connect.
 
